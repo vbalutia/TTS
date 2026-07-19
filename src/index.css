@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..900;1,300..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom brand colors for warm premium modern slate design */
+  --color-brand-50: #f4f6f7;
+  --color-brand-100: #e8ecee;
+  --color-brand-200: #cbd5dc;
+  --color-brand-300: #a0b3c1;
+  --color-brand-400: #6f8ba1;
+  --color-brand-500: #4f6e86;
+  --color-brand-600: #3f586d;
+  --color-brand-700: #34485a;
+  --color-brand-800: #2c3a4a;
+  --color-brand-900: #283340;
+  --color-brand-950: #1b222b;
+}
+
+/* Base resets & Custom subtle scrollbars */
+body {
+  font-family: var(--font-sans);
+  background-color: #0b0f14;
+  color: #f3f4f6;
+  overflow-y: auto;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Animations for voice generation ripples */
+@keyframes voice-ripple {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+.voice-pulse-ripple {
+  animation: voice-ripple 1.8s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}

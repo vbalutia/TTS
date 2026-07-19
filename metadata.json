@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Text to Speech",
+  "description": "Generate natural-sounding speech from text using the customizable voice profiles of Gemini TTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
